@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img">
+<title>pressEn · 纸带</title>
+<defs>
+<linearGradient id="tile" x1=".28" y1="0" x2=".72" y2="1"><stop stop-color="#FFFBF5"/><stop offset=".54" stop-color="#F9F4EC"/><stop offset="1" stop-color="#F1E9DF"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#fff" stop-opacity=".85"/><stop offset=".36" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".10"/></linearGradient>
+<filter id="ambient" x="-30%" y="-30%" width="160%" height="180%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="15"/></filter>
+<filter id="fog" x="-28%" y="-28%" width="160%" height="170%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.3"/></filter>
+<filter id="tight" x="-28%" y="-28%" width="160%" height="170%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation=".88"/></filter>
+</defs>
+<path fill="#100c06" opacity=".20" transform="translate(0 14)" filter="url(#ambient)" d="M361 100H663C751 100 787 109 826 130C856 146 878 168 894 198C915 237 924 273 924 361V663C924 751 915 787 894 826C878 856 856 878 826 894C787 915 751 924 663 924H361C273 924 237 915 198 894C168 878 146 856 130 826C109 787 100 751 100 663V361C100 273 109 237 130 198C146 168 168 146 198 130C237 109 273 100 361 100Z"/>
+<path fill="url(#tile)" stroke="#140f09" stroke-width="1.5" stroke-opacity=".11" d="M361 100H663C751 100 787 109 826 130C856 146 878 168 894 198C915 237 924 273 924 361V663C924 751 915 787 894 826C878 856 856 878 826 894C787 915 751 924 663 924H361C273 924 237 915 198 894C168 878 146 856 130 826C109 787 100 751 100 663V361C100 273 109 237 130 198C146 168 168 146 198 130C237 109 273 100 361 100Z"/>
+<path transform="translate(4 4) scale(.9921875)" fill="none" stroke="url(#rim)" stroke-width="6" d="M361 100H663C751 100 787 109 826 130C856 146 878 168 894 198C915 237 924 273 924 361V663C924 751 915 787 894 826C878 856 856 878 826 894C787 915 751 924 663 924H361C273 924 237 915 198 894C168 878 146 856 130 826C109 787 100 751 100 663V361C100 273 109 237 130 198C146 168 168 146 198 130C237 109 273 100 361 100Z"/>
+<g transform="translate(214 210) scale(5.96)">
+<g fill="#521e04" opacity=".28" transform="translate(1.5 4)" filter="url(#fog)"><path fill-rule="evenodd" d="M14 100V45C14 33 14 21 25 11 32 4 43 0 55 0 75 0 86 14 86 36 86 56 70 71.5 46 71.5 41 71.5 36 70.5 31 69V88.3ZM31 28V50.5C35 54.5 42 57.5 47 57.5 61 57.5 72.5 45 72.5 31 72.5 27 71.5 23.5 69.5 20 57 15.5 42 19.5 31 28Z"/></g>
+<g fill="#1e0d03" opacity=".15" transform="translate(.1 .55)" filter="url(#tight)"><path fill-rule="evenodd" d="M14 100V45C14 33 14 21 25 11 32 4 43 0 55 0 75 0 86 14 86 36 86 56 70 71.5 46 71.5 41 71.5 36 70.5 31 69V88.3ZM31 28V50.5C35 54.5 42 57.5 47 57.5 61 57.5 72.5 45 72.5 31 72.5 27 71.5 23.5 69.5 20 57 15.5 42 19.5 31 28Z"/></g>
+<defs>
+ <linearGradient id="edge" x1=".78" y1=".15" x2=".18" y2=".96"><stop stop-color="#790606"/><stop offset=".3" stop-color="#cc1618"/><stop offset=".68" stop-color="#ae1016"/><stop offset="1" stop-color="#650408"/></linearGradient>
+ <linearGradient id="stem" x1="0" y1="0" x2=".22" y2=".9"><stop stop-color="#870300"/><stop offset=".29" stop-color="#ff4b0a"/><stop offset="1" stop-color="#eb2e07"/></linearGradient>
+ <linearGradient id="curl" x1=".02" y1=".22" x2=".98" y2=".16"><stop stop-color="#ff5820"/><stop offset=".25" stop-color="#ff6628"/><stop offset=".64" stop-color="#fc400e"/><stop offset="1" stop-color="#db2610"/></linearGradient>
+ <linearGradient id="crease" x1=".25" y1=".17" x2=".70" y2=".85"><stop stop-color="#6b0002" stop-opacity=".78"/><stop offset=".47" stop-color="#970810" stop-opacity="0"/></linearGradient>
+<linearGradient id="turn" gradientUnits="userSpaceOnUse" x1="21" y1="36" x2="31.5" y2="43.4"><stop stop-color="#670300" stop-opacity=".96"/><stop offset=".28" stop-color="#a00700" stop-opacity=".72"/><stop offset="1" stop-color="#cc0900" stop-opacity="0"/></linearGradient>
+<linearGradient id="foldLine" x1="0" y1="0" x2="1" y2=".06"><stop stop-color="#870100"/><stop offset=".32" stop-color="#ae1600"/><stop offset=".69" stop-color="#971700"/><stop offset="1" stop-color="#5f0600"/></linearGradient>
+</defs>
+<path fill="url(#edge)" d="M25 44L31 50.5C35 54.5 42 57.5 47 57.5 61 57.5 72.5 45 72.5 31 72.5 27 71.5 23.5 69.5 20L63 12C76 16 86 24 86 36 86 56 70 71.5 46 71.5 41 71.5 36 70.5 31 69L25 66Z"/>
+<path fill="url(#crease)" d="M31 50.5C35 54.5 42 57.5 47 57.5V71.48C41 71.5 36 70.5 31 69Z"/>
+<path fill="url(#stem)" d="M14 100V46L21 29 31 22V88.3Z"/>
+<path fill="url(#turn)" d="M14 52C15.3 44.4 21.4 35 31 28V72H14Z"/>
+<path fill="url(#curl)" d="M14 52V45C14 33 14 21 25 11 32 4 43 0 55 0 75 0 86 14 86 36 86 28.1 78.6 22.9 69.5 20 57 15.5 42 19.5 31 28 21.4 35 15.3 44.4 14 52Z"/>
+<path fill="none" stroke="url(#foldLine)" stroke-width=".21" stroke-opacity=".88" d="M14.15 51.6C15.5 44.4 21.4 35 31 28 42 19.5 57 15.5 69.5 20 78.6 22.9 85.84 28.1 85.9 35.83"/>
+</g>
+</svg>

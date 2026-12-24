@@ -1,0 +1,13 @@
+#!/bin/zsh
+# Claude Code、Codex、Antigravity CLI 的“外部编辑器”：把输入框里的中文就地换成英文，并按设置决定是否直接发送。其他文件照常用原来的编辑器打开。
+f="${@[-1]}"
+# 只认三种输入框文件：Claude Code、Codex、Antigravity CLI
+case "$f" in
+  */claude-prompt*|claude-prompt*|*/editor/.tmp*.md|*/*-prompt-*.txt) ;;
+  *) exec ${=ZHEN_REAL_EDITOR:-vi} "$@" ;;
+esac
+cli="${0:A:h}/zhen-cli"
+"$cli" --editor "$f" >/dev/null 2>&1
+# 10 = 可以发送。翻译失败时文件不变，也不会发送
+[[ $? == 10 ]] && { "$cli" --submit $$ </dev/null >/dev/null 2>&1 & }
+exit 0

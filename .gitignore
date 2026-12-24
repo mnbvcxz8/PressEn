@@ -1,0 +1,18 @@
+build/
+*.app/
+.DS_Store
+models/
+signing/
+server.key
+*.gguf
+*.keychain-db
+dist/
+vendor/llama-server
+*.p8
+*.p12
+*.key
+*.cer
+# 早期设计稿，含本机路径
+logos/*.html
+logos/v2/*.html
+logos/pressen-*

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img">
+<title>pressEn · 传声鸟</title>
+<defs>
+<linearGradient id="tile" x1=".28" y1="0" x2=".72" y2="1"><stop stop-color="#FFD631"/><stop offset=".54" stop-color="#FFCA0E"/><stop offset="1" stop-color="#FFBB07"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#fff" stop-opacity=".50"/><stop offset=".36" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".10"/></linearGradient>
+<filter id="ambient" x="-30%" y="-30%" width="160%" height="180%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="15"/></filter>
+<filter id="fog" x="-28%" y="-28%" width="160%" height="170%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.3"/></filter>
+<filter id="tight" x="-28%" y="-28%" width="160%" height="170%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation=".88"/></filter>
+</defs>
+<path fill="#100c06" opacity=".20" transform="translate(0 14)" filter="url(#ambient)" d="M361 100H663C751 100 787 109 826 130C856 146 878 168 894 198C915 237 924 273 924 361V663C924 751 915 787 894 826C878 856 856 878 826 894C787 915 751 924 663 924H361C273 924 237 915 198 894C168 878 146 856 130 826C109 787 100 751 100 663V361C100 273 109 237 130 198C146 168 168 146 198 130C237 109 273 100 361 100Z"/>
+<path fill="url(#tile)" stroke="#140f09" stroke-width="1.5" stroke-opacity=".11" d="M361 100H663C751 100 787 109 826 130C856 146 878 168 894 198C915 237 924 273 924 361V663C924 751 915 787 894 826C878 856 856 878 826 894C787 915 751 924 663 924H361C273 924 237 915 198 894C168 878 146 856 130 826C109 787 100 751 100 663V361C100 273 109 237 130 198C146 168 168 146 198 130C237 109 273 100 361 100Z"/>
+<path transform="translate(4 4) scale(.9921875)" fill="none" stroke="url(#rim)" stroke-width="6" d="M361 100H663C751 100 787 109 826 130C856 146 878 168 894 198C915 237 924 273 924 361V663C924 751 915 787 894 826C878 856 856 878 826 894C787 915 751 924 663 924H361C273 924 237 915 198 894C168 878 146 856 130 826C109 787 100 751 100 663V361C100 273 109 237 130 198C146 168 168 146 198 130C237 109 273 100 361 100Z"/>
+<g transform="translate(222 224) scale(5.8)">
+
+<path fill="#10100E" fill-rule="evenodd" d="M17.5 79.75V34C17.5 15.22 32.96 0 51.65 0 65.47 0 76.93 7.85 82.02 19.46L96.48 16.84Q98.9 16.44 97.01 18.06L82.82 30.01 96.37 36.51Q98.28 37.51 96.11 38.06L84.07 40.81C80.6 55.99 67.16 66.37 51.65 66.37 46.6 66.37 41.98 65.29 37.78 63.22V83.45C37.78 94.74 28.18 100 17.06 100 10.94 100 5.26 98.28 1.9 95.44Q.6 94.32 2.32 93.78C11.78 90.67 17.5 86.4 17.5 79.75ZM68.8 23.6a6.8 6.8 0 1 0-13.6 0 6.8 6.8 0 1 0 13.6 0Z"/>
+</g>
+</svg>

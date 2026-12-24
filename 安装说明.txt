@@ -1,0 +1,23 @@
+PressEn：在输入框里打中文，按一下快捷键就换成英文。翻译在你的 Mac 上完成。
+
+需要：Apple 芯片的 Mac（M1 及以上），macOS 14 或更新，约 5 GB 硬盘空间。
+
+安装
+1. 把 PressEn 拖到旁边的 Applications（应用程序）文件夹。
+2. 从“应用程序”里打开 PressEn。
+3. 在弹出的窗口里点“去允许”，打开 PressEn 的辅助功能开关。
+4. 点“下载”，下载翻译模型（约 2.7 GB，只需一次）。
+
+使用
+打完中文，按 ⌥ + 回车。也可以在设置里改成单独按一下右侧的 ⌘ 或 ⌥。快捷键、发送方式和可用的 App 都能在菜单栏图标 →“设置…”里改。
+
+卸载
+1. 点菜单栏图标 →“退出”，把 PressEn 移到废纸篓。
+2. 打开“终端”，粘贴下面几行：
+launchctl bootout gui/$(id -u)/work.gistory.zhen-model
+rm ~/Library/LaunchAgents/work.gistory.zhen.plist ~/Library/LaunchAgents/work.gistory.zhen-model.plist
+rm -r ~/.local/share/zh-en "$HOME/Library/Application Support/ZhEn"
+3. 如果连接过终端里的 AI 工具，撤销对应设置：
+   Codex：打开 ~/.codex/config.toml 和 ~/.zshrc，删掉“# PressEn”那一行和它下面加的内容。
+   Gemini（Antigravity CLI）：打开 ~/.gemini/antigravity-cli/settings.json，删掉 editor 那一行。
+   Claude Code：打开 ~/.claude/settings.json，删掉 VISUAL 那一行；打开 ~/.claude/keybindings.json，删掉 alt+enter 那一行。
