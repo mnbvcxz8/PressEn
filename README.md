@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="logos/v2/pressEn-fold.png" width="128" alt="PressEn icon">
+<img src="logos/v2/pressEn-fold.png" width="128" alt="PressEn 图标">
 
 # PressEn
 
-**Type Chinese. Press a shortcut. Send English.**
+**打中文，按一下，发出去就是英文。**
 
-A macOS menu bar app that translates Chinese into English right inside the text box you are typing in, using a model that runs on your Mac.
+一个 macOS 菜单栏小工具：在你正在打字的输入框里，直接把中文换成英文。翻译模型就在你的 Mac 上运行。
 
 [![Release](https://img.shields.io/github/v/release/mnbvcxz8/PressEn?color=d0342c)](https://github.com/mnbvcxz8/PressEn/releases/latest)
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)
@@ -14,153 +14,153 @@ A macOS menu bar app that translates Chinese into English right inside the text 
 ![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-**English** · [简体中文](README.zh-CN.md)
+[English](README.en.md) · **简体中文**
 
-[**Download**](https://github.com/mnbvcxz8/PressEn/releases/latest) · [Usage](#usage) · [How it works](#how-it-works) · [FAQ](#faq)
+[**下载**](https://github.com/mnbvcxz8/PressEn/releases/latest) · [使用方法](#使用方法) · [工作原理](#工作原理) · [常见问题](#常见问题)
 
 </div>
 
 ---
 
-| You type | PressEn sends |
+| 你输入 | PressEn 发出 |
 |---|---|
 | 做，先不要发布 | Do it, but don't publish yet |
 | 看一下 ~/.zshrc 第 3 行，别动 .env | Check line 3 of ~/.zshrc, but don't touch .env |
 | 如果测试没通过就不要合并 | Do not merge if the tests fail |
 
-## Features
+## 特点
 
-- **Translates in place.** No pop-up window and no copy and paste. The English replaces your Chinese in the same text box.
-- **Runs on your Mac.** Translation uses a local Qwen model, so your text is not uploaded for translation.
-- **Sends for you, or waits.** Translate and send with one key press, or review the English first.
-- **Works in terminal AI tools.** Connects to Claude Code, Codex and Antigravity CLI.
-- **Keeps code intact.** File names, paths, commands, URLs and code blocks stay as you typed them. If one goes missing, PressEn retries, and stops if it still can't get it right.
-- **Your shortcut.** Use a key combination, or a single tap of the right ⌘ or ⌥ key.
-- **Your glossary.** Set fixed translations for names, places and products.
-- **Frees memory when idle.** The model unloads after 2 minutes by default.
-
-<div align="center">
-<img src="docs/translate.png" width="440" alt="The test page in PressEn, with Chinese on top and the English translation below">
-</div>
-
-## Installation
-
-**Requirements:** a Mac with Apple silicon, macOS 14 or later, and about 5 GB of free disk space.
-
-1. Download the `.dmg` from [Releases](https://github.com/mnbvcxz8/PressEn/releases/latest) and drag **PressEn** to **Applications**.
-2. Open PressEn, click **去允许** (Allow) and turn on PressEn under Accessibility.
-3. Click **下载** (Download) to get the translation model. This is about 2.7 GB and happens once.
-
-The app is signed with an Apple Developer ID and notarized by Apple. Its interface is currently in Chinese only.
-
-## Usage
-
-Type Chinese in a text box and press <kbd>⌥</kbd> + <kbd>Return</kbd>.
-
-To change the shortcut, sending mode, apps, model or glossary, open the menu bar icon and choose **设置…** (Settings).
+- **就地翻译**：不弹窗，不用复制粘贴，英文直接替换输入框里的中文。
+- **在本机运行**：用本地的千问模型翻译，不会为了翻译上传你的文字。
+- **可以直接发送**：按一下就翻译并发送，也可以先检查再发。
+- **支持终端里的 AI 工具**：可以连接 Claude Code、Codex 和 Antigravity CLI。
+- **不动代码**：文件名、路径、命令、网址和代码块保持原样。如果译文漏掉了，会自动重译，仍不对就停下。
+- **快捷键随你定**：可以用组合键，也可以单独按一下右侧的 ⌘ 或 ⌥。
+- **自定义词表**：给人名、地名、产品名指定固定译法。
+- **不用时释放内存**：默认闲置 2 分钟后卸载模型。
 
 <div align="center">
-<img src="docs/settings.png" width="440" alt="PressEn settings: shortcut, sending mode and the list of apps">
+<img src="docs/translate.png" width="440" alt="PressEn 的试译页面，上面是中文，下面是英文译文">
 </div>
 
-### Where it works
+## 安装
 
-| Where | What it does |
+**需要：** Apple 芯片的 Mac，macOS 14 或更新，约 5 GB 可用硬盘空间。
+
+1. 从 [Releases](https://github.com/mnbvcxz8/PressEn/releases/latest) 下载 `.dmg`，把 **PressEn** 拖到**应用程序**。
+2. 打开 PressEn，点**去允许**，打开 PressEn 的辅助功能开关。
+3. 点**下载**，下载翻译模型。约 2.7 GB，只需一次。
+
+安装包已用 Apple Developer ID 签名，并通过苹果公证。
+
+## 使用方法
+
+在输入框里打完中文，按 <kbd>⌥</kbd> + <kbd>回车</kbd>。
+
+快捷键、发送方式、可用的 App、模型和词表，都在菜单栏图标 →**设置…**里改。
+
+<div align="center">
+<img src="docs/settings.png" width="440" alt="PressEn 设置：快捷键、发送方式和 App 列表">
+</div>
+
+### 在哪里能用
+
+| 位置 | 效果 |
 |---|---|
-| Chat apps, such as Claude and ChatGPT | Translates the text box, then sends |
-| Chat websites in a browser | Translates the text box, then sends |
-| Mail and documents, such as Mail, Outlook on the web and Google Docs | Translates selected text only, never sends |
-| Other websites | Translates the text box, never sends |
-| Claude Code, Codex and Antigravity CLI in Terminal or Motty | Translates the prompt, then sends |
+| Claude、ChatGPT 等聊天 App | 翻译输入框，然后发送 |
+| 浏览器里的聊天网页 | 翻译输入框，然后发送 |
+| 邮件和文档，如“邮件”、网页版 Outlook、Google 文档 | 只翻译选中的文字，不发送 |
+| 其他网页 | 翻译输入框，不发送 |
+| “终端”或 Motty 里的 Claude Code、Codex、Antigravity CLI | 翻译输入的内容，然后发送 |
 
-You can add other apps in Settings. Newly added apps translate without sending until you change that.
+在设置里可以添加其他 App。新添加的 App 默认只翻译、不发送，可以自己改。
 
-### Terminal AI tools
+### 终端里的 AI 工具
 
-1. In Settings, find **终端里的 AI 工具** (Terminal AI tools) and click **连接** (Connect).
-2. Open a **new** terminal window so the change takes effect.
+1. 在设置里找到**终端里的 AI 工具**，点**连接**。
+2. **新开**一个终端窗口，设置才会生效。
 
-Connecting edits the tool's own settings files and, for Codex, `~/.zshrc`. PressEn saves a copy of each existing file first, ending in `.before-pressen`.
+连接时会修改该工具自己的设置文件，Codex 还会修改 `~/.zshrc`。已有的文件会先备份，备份文件名以 `.before-pressen` 结尾。
 
-### Models
+### 模型
 
-| Model | Memory in use | Download |
+| 模型 | 使用时的内存 | 下载 |
 |---|---|---|
-| Qwen 4B (default) | about 3.6 GB | 2.7 GB |
-| Qwen 9B | about 6.8 GB | larger, slower |
+| 千问 4B（默认） | 约 3.6 GB | 2.7 GB |
+| 千问 9B | 约 6.8 GB | 更大，也稍慢 |
 
-## How it works
+## 工作原理
 
 ```mermaid
 flowchart LR
-    A[Chinese in a text box] -->|shortcut| B[PressEn]
-    B -->|localhost only| C[llama-server + Qwen]
-    C --> D{Checks pass?}
-    D -->|yes| E[Fill in English and send]
-    D -->|needs a look| F[Fill in, you review]
-    D -->|no| G[Keep the Chinese, don't send]
+    A[输入框里的中文] -->|快捷键| B[PressEn]
+    B -->|只在本机| C[llama-server + 千问]
+    C --> D{检查译文}
+    D -->|通过| E[填入英文并发送]
+    D -->|需要看一眼| F[填入英文，由你检查]
+    D -->|不通过| G[保留中文，不发送]
 ```
 
-- **Apps:** PressEn uses the macOS Accessibility permission to read and replace the text in the active text box.
-- **Terminals:** a terminal has no text box that other apps can read, so PressEn acts as the tool's external editor.
-- **Checks:** PressEn looks for missing file names or commands, leftover Chinese, wrong line counts and unusual length before it sends anything.
+- **普通 App：** 用 macOS 的辅助功能权限，读取并替换当前输入框里的文字。
+- **终端：** 终端没有可供其他 App 读取的输入框，所以 PressEn 充当这些工具的“外部编辑器”。
+- **检查：** 发送前会检查有没有漏掉文件名或命令、有没有残留中文、行数对不对、长度是否正常。
 
-## Privacy
+## 隐私
 
-- Translation happens on your Mac, through a server that only listens on `127.0.0.1`.
-- PressEn connects to the internet to download a model, from ModelScope with Hugging Face as a backup.
-- Logs record results and errors, not your text. The Chinese originals in the menu are cleared when you quit.
+- 翻译在你的 Mac 上完成，翻译服务只监听 `127.0.0.1`。
+- PressEn 联网是为了下载模型，来源是 ModelScope，备用 Hugging Face。
+- 日志只记录结果和错误，不记录你的文字。菜单里“最近的中文原文”在退出后清空。
 
-Once a message is sent, the app or website you sent it to handles it under its own policy.
+消息发出去之后，由你所用的 App 或网站按它自己的政策处理。
 
-## Building from source
+## 自己编译
 
-You need the Xcode Command Line Tools. The `llama-server` binary is not in this repository, so copy it from an installed release:
+需要 Xcode Command Line Tools。仓库里没有放 `llama-server`，请从已安装的正式版里复制：
 
 ```sh
 git clone https://github.com/mnbvcxz8/PressEn.git
 cd PressEn
 cp /Applications/PressEn.app/Contents/Helpers/llama-server vendor/
-./build.sh        # creates build/PressEn.app
+./build.sh        # 生成 build/PressEn.app
 ```
 
-Without the author's certificate, the build is signed for local use only, and macOS asks for the Accessibility permission again after each rebuild. See the [development notes](开发说明.md) (in Chinese) for more.
+没有作者的证书时，编译结果只适合在自己的 Mac 上用，而且每次重新编译后都要重新允许辅助功能。更多细节见[开发说明](开发说明.md)。
 
-## FAQ
+## 常见问题
 
 <details>
-<summary><b>Codex says "Cannot open external editor: set $VISUAL or $EDITOR"</b></summary>
+<summary><b>Codex 提示 “Cannot open external editor: set $VISUAL or $EDITOR”</b></summary>
 
-The terminal window was opened before you connected Codex. Open a new window, or run `source ~/.zshrc`, then start Codex again.
+这个终端窗口是在连接 Codex 之前打开的。新开一个窗口，或先运行 `source ~/.zshrc`，再启动 Codex。
 </details>
 
 <details>
-<summary><b>Does it work over SSH?</b></summary>
+<summary><b>通过 SSH 能用吗？</b></summary>
 
-No. A tool running on another computer can't reach the translator on your Mac.
+不能。在另一台电脑上运行的工具，用不到你这台 Mac 上的翻译。
 </details>
 
 <details>
-<summary><b>How accurate is it?</b></summary>
+<summary><b>翻译准不准？</b></summary>
 
-Good for everyday instructions and messages, but the model is small and makes mistakes. Review anything important before sending. You can also turn on **重要操作先让我检查**, which holds messages that mention deleting, paying or publishing.
+日常的指令和消息够用，但模型较小，会出错。重要内容请先检查再发。也可以打开**重要操作先让我检查**，提到删除、付款、发布等字眼时就不会直接发送。
 </details>
 
 <details>
-<summary><b>How do I uninstall it?</b></summary>
+<summary><b>怎么卸载？</b></summary>
 
-The steps are in `安装说明.txt`, inside the `.dmg`.
+步骤写在 `.dmg` 里的 `安装说明.txt`。
 </details>
 
-## Contributing
+## 参与
 
-Bug reports and ideas are welcome in [Issues](https://github.com/mnbvcxz8/PressEn/issues). For a wrong translation, please include the Chinese text and the English you got, with private details removed.
+欢迎在 [Issues](https://github.com/mnbvcxz8/PressEn/issues) 里反馈问题和建议。如果是翻译错误，请附上中文原文和得到的英文，并先去掉私人信息。
 
-## Acknowledgments
+## 致谢
 
-- [llama.cpp](https://github.com/ggml-org/llama.cpp) runs the model. It is included under the [MIT License](vendor/llama.cpp-LICENSE.txt).
-- [Qwen](https://github.com/QwenLM) provides the models, which are downloaded separately under their own licenses.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)：负责运行模型，按 [MIT 许可证](vendor/llama.cpp-LICENSE.txt)随 App 附带。
+- [Qwen](https://github.com/QwenLM)：翻译模型，由用户另行下载，遵循各自的许可证。
 
-## License
+## 许可证
 
-[MIT](LICENSE). The bundled llama.cpp and the Qwen models keep their own licenses.
+[MIT](LICENSE)。随附的 llama.cpp 和千问模型遵循各自的许可证。
