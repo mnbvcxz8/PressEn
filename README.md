@@ -12,6 +12,7 @@ A macOS menu bar app that translates Chinese into English right inside the text 
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)
 ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-black)
 ![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -159,3 +160,7 @@ Bug reports and ideas are welcome in [Issues](https://github.com/mnbvcxz8/PressE
 
 - [llama.cpp](https://github.com/ggml-org/llama.cpp) runs the model. It is included under the [MIT License](vendor/llama.cpp-LICENSE.txt).
 - [Qwen](https://github.com/QwenLM) provides the models, which are downloaded separately under their own licenses.
+
+## License
+
+[MIT](LICENSE). The bundled llama.cpp and the Qwen models keep their own licenses.

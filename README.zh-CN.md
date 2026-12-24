@@ -12,6 +12,7 @@
 ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-black?logo=apple)
 ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-black)
 ![Swift](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 [English](README.md) · **简体中文**
 
@@ -159,3 +160,7 @@ cp /Applications/PressEn.app/Contents/Helpers/llama-server vendor/
 
 - [llama.cpp](https://github.com/ggml-org/llama.cpp)：负责运行模型，按 [MIT 许可证](vendor/llama.cpp-LICENSE.txt)随 App 附带。
 - [Qwen](https://github.com/QwenLM)：翻译模型，由用户另行下载，遵循各自的许可证。
+
+## 许可证
+
+[MIT](LICENSE)。随附的 llama.cpp 和千问模型遵循各自的许可证。
